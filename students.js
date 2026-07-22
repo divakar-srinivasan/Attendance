@@ -7,7 +7,6 @@ const students = [
     "Divya M",
     "Harini C",
     "J.Rajesh",
-    "Jayalakshmi M",
     "Keerthana J",
     "Naga Poojashree M",
     "Nisha V",
