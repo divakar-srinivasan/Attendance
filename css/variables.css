@@ -1,0 +1,54 @@
+:root {
+    --bg: #f4f7fb;
+    --surface: #ffffff;
+    --surface-2: #f9fbff;
+    --text: #15213a;
+    --muted: #64748b;
+    --border: #e7ebf4;
+    --accent: #4f46e5;
+    --accent-soft: #eef2ff;
+    --present: #16a34a;
+    --present-soft: #dcfce7;
+    --absent: #ef4444;
+    --absent-soft: #fee2e2;
+    --shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+    --radius: 22px;
+}
+
+body.dark {
+    --bg: #07111f;
+    --surface: #0f172a;
+    --surface-2: #121d30;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --border: #22304a;
+    --accent: #818cf8;
+    --accent-soft: #1f2a44;
+    --present: #4ade80;
+    --present-soft: #123325;
+    --absent: #f87171;
+    --absent-soft: #3b1616;
+    --shadow: 0 18px 40px rgba(2, 6, 23, 0.45);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, var(--bg), var(--surface-2));
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+button,
+input {
+    font: inherit;
+}

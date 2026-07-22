@@ -1,0 +1,349 @@
+.app-shell {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 22px;
+}
+
+.hero-card,
+.control-card,
+.table-card,
+.footer-card,
+.summary-card,
+.metric-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.hero-card {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    padding: 20px 24px;
+    margin-bottom: 18px;
+    backdrop-filter: blur(12px);
+}
+
+.header-top,
+.header-actions,
+.controls,
+.status-bar,
+.modal-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.header-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.brand-block h1 {
+    margin: 0;
+    font-size: clamp(1.35rem, 2vw, 1.8rem);
+}
+
+.eyebrow {
+    margin: 0 0 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.24em;
+    font-size: 0.72rem;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.icon-button,
+.action-buttons button,
+.primary,
+.danger,
+.secondary-btn,
+.toggle-btn {
+    border: none;
+    cursor: pointer;
+}
+
+.icon-button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.meta-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--muted);
+}
+
+.dashboard {
+    display: grid;
+    gap: 18px;
+}
+
+.summary-section {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.summary-card,
+.metric-card {
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.summary-card {
+    min-height: 112px;
+}
+
+.card-icon {
+    font-size: 1.3rem;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--accent-soft);
+}
+
+.summary-card p,
+.metric-card span {
+    margin: 0 0 4px;
+    color: var(--muted);
+}
+
+.summary-card strong,
+.metric-card strong {
+    font-size: 1.55rem;
+}
+
+.present-card {
+    border-top: 4px solid var(--present);
+}
+
+.absent-card {
+    border-top: 4px solid var(--absent);
+}
+
+.total-card {
+    border-top: 4px solid var(--accent);
+}
+
+.remaining-card {
+    border-top: 4px solid #f59e0b;
+}
+
+.insight-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.control-card {
+    padding: 18px 20px;
+}
+
+.controls {
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+}
+
+.search-field {
+    flex: 1 1 260px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+}
+
+.search-field input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text);
+}
+
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.action-buttons button,
+.primary,
+.danger,
+.secondary-btn {
+    padding: 10px 14px;
+    border-radius: 999px;
+    color: white;
+    background: var(--accent);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, 0.15);
+}
+
+.action-buttons button:nth-child(2n) {
+    background: #2563eb;
+}
+
+.danger {
+    background: var(--absent);
+}
+
+.secondary-btn {
+    background: var(--surface-2);
+    color: var(--text);
+    box-shadow: none;
+    border: 1px solid var(--border);
+}
+
+.primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.status-bar {
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+}
+
+.table-card {
+    padding: 8px;
+}
+
+.table-wrapper {
+    max-height: 520px;
+    overflow: auto;
+    border-radius: 18px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+}
+
+thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: var(--surface);
+}
+
+th,
+td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+th {
+    font-size: 0.95rem;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+}
+
+tbody tr:nth-child(even) {
+    background: var(--surface-2);
+}
+
+.student-name {
+    font-weight: 600;
+}
+
+.button-group {
+    display: inline-flex;
+    gap: 8px;
+}
+
+.toggle-btn {
+    padding: 8px 12px;
+    border-radius: 999px;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+}
+
+.toggle-btn.active.present {
+    background: var(--present-soft);
+    color: var(--present);
+    border-color: var(--present);
+}
+
+.toggle-btn.active.absent {
+    background: var(--absent-soft);
+    color: var(--absent);
+    border-color: var(--absent);
+}
+
+.footer-card {
+    padding: 16px 20px;
+    color: var(--muted);
+    text-align: center;
+}
+
+.toast-container {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.toast {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    padding: 12px 14px;
+    border-radius: 12px;
+    min-width: 220px;
+}
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.5);
+    display: grid;
+    place-items: center;
+    z-index: 100;
+    padding: 16px;
+}
+
+.modal-backdrop.hidden {
+    display: none;
+}
+
+.modal-card {
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 18px;
+    padding: 24px;
+    width: min(420px, 100%);
+    box-shadow: var(--shadow);
+}
+
+.modal-card h3 {
+    margin: 0 0 8px;
+}
+
+.hidden {
+    display: none;
+}

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attendance Management System</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app-shell">
+        <header class="hero-card">
+            <div class="header-top">
+                <div class="brand-block">
+                    <p class="eyebrow">Daily Classroom Tracker</p>
+                    <h1>📚 Attendance Management System</h1>
+                </div>
+                <div class="header-actions">
+                    <div class="meta-pill">
+                        <span>📅</span>
+                        <span id="currentDate">--</span>
+                    </div>
+                    <div class="meta-pill">
+                        <span>🕒</span>
+                        <span id="liveTime">--</span>
+                    </div>
+                    <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle theme">
+                        🌙
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="dashboard">
+            <section class="summary-section" aria-label="Attendance summary">
+                <article class="summary-card present-card">
+                    <div class="card-icon">🟢</div>
+                    <div>
+                        <p>Present</p>
+                        <strong id="presentCount">0</strong>
+                    </div>
+                </article>
+                <article class="summary-card absent-card">
+                    <div class="card-icon">🔴</div>
+                    <div>
+                        <p>Absent</p>
+                        <strong id="absentCount">0</strong>
+                    </div>
+                </article>
+                <article class="summary-card total-card">
+                    <div class="card-icon">👥</div>
+                    <div>
+                        <p>Total Students</p>
+                        <strong id="totalCount">0</strong>
+                    </div>
+                </article>
+                <article class="summary-card remaining-card">
+                    <div class="card-icon">⏳</div>
+                    <div>
+                        <p>Remaining</p>
+                        <strong id="remainingCount">0</strong>
+                    </div>
+                </article>
+            </section>
+
+            <section class="insight-row" aria-label="Attendance percentages">
+                <div class="metric-card">
+                    <span>Present Percentage</span>
+                    <strong id="presentPercent">0%</strong>
+                </div>
+                <div class="metric-card">
+                    <span>Absent Percentage</span>
+                    <strong id="absentPercent">0%</strong>
+                </div>
+                <div class="metric-card">
+                    <span>Total Attendance Marked</span>
+                    <strong id="totalMarked">0</strong>
+                </div>
+            </section>
+
+            <section class="control-card">
+                <div class="controls">
+                    <label class="search-field" for="searchInput">
+                        <span>🔎</span>
+                        <input id="searchInput" type="search" placeholder="Search student..." />
+                    </label>
+
+                    <div class="action-buttons">
+                        <button id="markAllPresentBtn" type="button">✅ Mark All Present</button>
+                        <button id="markAllAbsentBtn" type="button">❌ Mark All Absent</button>
+                        <button id="resetAttendanceBtn" type="button" class="danger">↺ Reset</button>
+                        <button id="saveAttendanceBtn" type="button" class="primary" disabled>💾 Save
+                            Attendance</button>
+                        <button id="printBtn" type="button">🖨 Print Full Attendance</button>
+                        <button id="printAbsentBtn" type="button">🖨 Print Absent List</button>
+                        <button id="exportBtn" type="button">📄 Export CSV</button>
+                    </div>
+                </div>
+
+                <div class="status-bar">
+                    <span id="statusMessage">Ready to mark attendance</span>
+                </div>
+            </section>
+
+            <section class="table-card">
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>S.No</th>
+                                <th>Student Name</th>
+                                <th>Attendance</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentTableBody"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer class="footer-card">
+                <p>🚀 Ready2Learn | ❤️ Made by 💻 Divakar S</p>
+            </footer>
+        </main>
+    </div>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <div id="confirmModalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true"
+        aria-labelledby="confirmTitle">
+        <div class="modal-card">
+            <h3 id="confirmTitle">Reset attendance?</h3>
+            <p>Are you sure you want to reset today's attendance?</p>
+            <div class="modal-actions">
+                <button id="confirmResetNo" type="button" class="secondary-btn">No</button>
+                <button id="confirmResetYes" type="button" class="danger">Yes</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data/students.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/toast.js"></script>
+    <script src="js/summary.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/datetime.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/export.js"></script>
+    <script src="js/print.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/attendance.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

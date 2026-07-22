@@ -1,0 +1,55 @@
+.icon-button,
+.action-buttons button,
+.primary,
+.danger,
+.secondary-btn,
+.toggle-btn,
+.summary-card,
+.metric-card,
+.search-field,
+.toast {
+    transition: transform 0.18s ease-out, box-shadow 0.18s ease-out, background-color 0.18s ease-out, color 0.18s ease-out, border-color 0.18s ease-out, opacity 0.18s ease-out;
+}
+
+.icon-button:hover,
+.action-buttons button:hover,
+.primary:hover,
+.danger:hover,
+.secondary-btn:hover,
+.toggle-btn:hover {
+    transform: translateY(-2px);
+}
+
+.summary-card:hover,
+.metric-card:hover {
+    transform: translateY(-2px);
+}
+
+.search-field:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+.toast {
+    opacity: 0;
+    transform: translateY(8px);
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.summary-card.pulse {
+    animation: card-bounce 0.35s ease;
+}
+
+@keyframes card-bounce {
+    0% {
+        transform: scale(0.97);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}

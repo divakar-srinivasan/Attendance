@@ -1,0 +1,16 @@
+@media print {
+    body {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    .app-shell,
+    .hero-card,
+    .control-card,
+    .table-card,
+    .footer-card,
+    .toast-container,
+    .modal-backdrop {
+        display: none !important;
+    }
+}
