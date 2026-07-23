@@ -1,6 +1,5 @@
 const students = [
     "A.Anis Fathima",
-    "Abithas Zion R",
     "Afritha Shafrin S",
     "B.akshaya",
     "Dharshini S",
@@ -14,6 +13,5 @@ const students = [
     "Sankari S",
     "Sherlin Sophiya A",
     "Shree Anusiya A",
-    "Sri Aswathi S",
-    "Yaseer Arafath A"
+    "Sri Aswathi S"
 ];
